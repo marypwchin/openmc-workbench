@@ -7,7 +7,7 @@
   <text x="54" y="105" fill="#223445" font-size="41" font-weight="700" font-family="Arial,Helvetica,sans-serif">Exploring ENDF/B-VIII.1</text>
   <text x="54" y="136" fill="#5D6D7D" font-size="18" font-weight="400" font-family="Arial,Helvetica,sans-serif">From the library index to reaction data and MT availability</text>
   <line x1="54" y1="156" x2="1146" y2="156" stroke="#D5E0E8" stroke-width="1.4" stroke-linecap="round"/>
-  <text x="54" y="184" fill="#5D6D7D" font-size="14" font-weight="700" font-family="Arial,Helvetica,sans-serif" letter-spacing="1.1">01  CROSS_SECTIONS.XML — THE LIBRARY INDEX</text>
+  <text x="54" y="184" fill="#5D6D7D" font-size="14" font-weight="700" font-family="Arial,Helvetica,sans-serif" letter-spacing="1.1">CROSS_SECTIONS.XML — THE LIBRARY INDEX</text>
   <rect x="54" y="199" width="310" height="240" rx="11" fill="#FFFFFF" stroke="#D5E0E8" stroke-width="1.4"/>
   <rect x="379" y="199" width="767" height="240" rx="11" fill="#FFFFFF" stroke="#D5E0E8" stroke-width="1.4"/>
   <text x="74" y="230" fill="#223445" font-size="23" font-weight="700" font-family="Arial,Helvetica,sans-serif">ENDF/B-VIII.1 library</text>
@@ -69,7 +69,7 @@
   <text x="862" y="380" fill="#223445" font-size="13" font-weight="400" font-family="monospace">thermal/…</text>
   <text x="1054" y="380" fill="#223445" font-size="12" font-weight="400" font-family="monospace">thermal</text>
   <text x="776" y="427" fill="#4477AA" font-size="14" font-weight="700" font-family="Arial,Helvetica,sans-serif">768 indexed library entries</text>
-  <text x="54" y="467" fill="#5D6D7D" font-size="14" font-weight="700" font-family="Arial,Helvetica,sans-serif" letter-spacing="1.1">02  REACTIONS INSIDE AN HDF5 NUCLIDE FILE</text>
+  <text x="54" y="467" fill="#5D6D7D" font-size="14" font-weight="700" font-family="Arial,Helvetica,sans-serif" letter-spacing="1.1">REACTIONS INSIDE AN HDF5 NUCLIDE FILE</text>
   <rect x="54" y="481" width="582" height="207" rx="11" fill="#FFFFFF" stroke="#D5E0E8" stroke-width="1.4"/>
   <rect x="650" y="481" width="496" height="207" rx="11" fill="#FFFFFF" stroke="#D5E0E8" stroke-width="1.4"/>
   <text x="74" y="512" fill="#223445" font-size="23" font-weight="700" font-family="Arial,Helvetica,sans-serif">neutron/Li6.h5</text>
@@ -109,7 +109,7 @@
   <text x="706.5" y="671" fill="#FFFFFF" font-size="14" font-weight="700" font-family="monospace" text-anchor="middle">444</text>
   <text x="755" y="671" fill="#223445" font-size="16" font-weight="400" font-family="Arial,Helvetica,sans-serif">damage-energy</text>
   <text x="935" y="676" fill="#5D6D7D" font-size="17" font-weight="400" font-family="Arial,Helvetica,sans-serif" text-anchor="middle">…</text>
-  <text x="54" y="714" fill="#5D6D7D" font-size="14" font-weight="700" font-family="Arial,Helvetica,sans-serif" letter-spacing="1.1">03  MATERIALS × MT AVAILABILITY</text>
+  <text x="54" y="714" fill="#5D6D7D" font-size="14" font-weight="700" font-family="Arial,Helvetica,sans-serif" letter-spacing="1.1">MATERIALS × MT AVAILABILITY</text>
   <rect x="54" y="729" width="1092" height="139" rx="11" fill="#FFFFFF" stroke="#D5E0E8" stroke-width="1.4"/>
   <text x="76" y="759" fill="#223445" font-size="21" font-weight="700" font-family="Arial,Helvetica,sans-serif">Which MTs are available for which materials?</text>
   <text x="76" y="790" fill="#4477AA" font-size="18" font-weight="700" font-family="Arial,Helvetica,sans-serif">557 neutron materials × 344 MT identifiers</text>

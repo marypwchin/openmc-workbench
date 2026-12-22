@@ -98,7 +98,7 @@ the [ENDF/B-VIII.1 exploration notebook](0_nuclear_data/0_1_explore_endf_b81.ipy
 :gutter: 2
 
 :::{grid-item}
-[![OpenMC exploring endf b81](0_nuclear_data/openmc_exploring_endf_b81.svg)](0_nuclear_data/0_0_set_up_nuclear_data.ipynb)
+[![exploring endf](0_nuclear_data/exploring_endf.svg)](0_nuclear_data/0_0_set_up_nuclear_data.ipynb)
 :::
 
 :::{grid-item}
