@@ -24,11 +24,12 @@ The [Workbench website](https://marypwchin.github.io/openmc-workbench/) of this 
 ## Status
 
 <!-- shared:status -->
-This is an active and evolving workbench.
+
+v1.0.0 is a snapshot of the workbench as of December 2026, run with OpenMC 0.16.0.
 
 The repository is public in the spirit of open-source collaboration and scientific exchange. Alongside the Jupyter notebooks and C++ programs, it documents what goes on behind the scenes — data preparation, configuration, and computational environment — for transparency and reproducibility.
 
-Rather than a polished end-user tutorial, the workbench is a record of ongoing exploration. Comments, corrections, and peer review are welcome.
+Rather than a polished end-user tutorial, the workbench is a record of exploration. Comments, corrections, and peer review are welcome.
 <!-- /shared:status -->
 
 ## The workbench at a glance
@@ -176,3 +177,7 @@ See [docs/compilers_and_libraries.md](docs/compilers_and_libraries.md).
 OpenMC Workbench is released under the [Apache License 2.0](LICENSE). You are welcome to use, modify, and build upon the work, subject to the license terms.
 
 For academic use, please cite the Workbench using [CITATION.cff](CITATION.cff), and acknowledge the relevant original publications and data sources.
+
+## About
+
+The sibling of OpenMC Workbench for Rubin Observatory data is [Rubin Workbench](https://github.com/marypwchin/rubin-workbench).

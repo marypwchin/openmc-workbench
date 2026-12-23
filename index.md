@@ -20,11 +20,12 @@ By Mary P. W. Chin
 ## Status
 
 <!-- shared:status -->
-This is an active and evolving workbench.
+
+v1.0.0 is a snapshot of the workbench as of December 2026, run with OpenMC 0.16.0.
 
 The repository is public in the spirit of open-source collaboration and scientific exchange. Alongside the Jupyter notebooks and C++ programs, it documents what goes on behind the scenes — data preparation, configuration, and computational environment — for transparency and reproducibility.
 
-Rather than a polished end-user tutorial, the workbench is a record of ongoing exploration. Comments, corrections, and peer review are welcome.
+Rather than a polished end-user tutorial, the workbench is a record of exploration. Comments, corrections, and peer review are welcome.
 <!-- /shared:status -->
 
 ## Nuts and bolts
