@@ -183,11 +183,14 @@ def gallery_images(paths):
 
 
 def gallery_pages():
-    """Markdown and notebook pages listed in the MyST table of contents."""
+    """Markdown and notebook pages listed in the MyST table of contents.
+
+    A section README sits on a plain `file:` line below its `- title:`.
+    """
     pages = set()
     text = (ROOT / 'myst.yml').read_text(encoding='utf-8')
     for line in text.splitlines():
-        item = re.match(r'^\s*-\s+(file|pattern):\s*(.*?)\s*$', line)
+        item = re.match(r'^\s*(?:-\s+)?(file|pattern):\s*(.*?)\s*$', line)
         if item is None:
             continue
         kind, value = item.groups()
@@ -228,6 +231,12 @@ def gallery_items(paths):
         else:
             myst_target = code_url(target) if target != folder.as_posix() else (
                 code_url(target).replace('/blob/main/', '/tree/main/'))
+
+        # A Markdown page with the same name as the SVG is its own destination.
+        page = Path(image).with_suffix('.md').as_posix()
+        if page in known:
+            target = page
+            myst_target = page if page in published else code_url(page)
 
         caption = Path(image).stem.replace('_', ' ')
         caption = re.sub(r'^openmc ', 'OpenMC ', caption, flags=re.I)
@@ -333,7 +342,7 @@ def shared_block(text, name):
 
 
 def exploration_notes(readme):
-    """Copy selected Nuts and bolts subsections from README.md."""
+    """Copy every ### subsection of Nuts and bolts from README.md, in order."""
     nuts_and_bolts = re.search(r'(?m)^## Nuts and bolts[ \t]*$', readme)
     if nuts_and_bolts is None:
         raise ValueError('README.md needs ## Nuts and bolts')
@@ -341,20 +350,10 @@ def exploration_notes(readme):
     following = re.search(r'(?m)^## [^\n]+$', readme[nuts_and_bolts.end():])
     end = nuts_and_bolts.end() + following.start() if following else len(readme)
     content = readme[nuts_and_bolts.end():end]
-    headings = list(re.finditer(r'(?m)^### ([^\n]+?)[ \t]*$', content))
-    subsections = {}
-    for i, heading in enumerate(headings):
-        stop = headings[i + 1].start() if i + 1 < len(headings) else len(content)
-        name = heading[1].strip()
-        if name in subsections:
-            raise ValueError(f'Duplicate ### {name} subsection in README.md')
-        subsections[name] = content[heading.start():stop].strip()
-
-    names = ('Python and C++', 'Programmatic approach', 'Plotting style')
-    for name in names:
-        if name not in subsections:
-            raise ValueError(f'README.md needs a ### {name} subsection under ## Nuts and bolts')
-    return '\n\n'.join(subsections[name] for name in names)
+    first = re.search(r'(?m)^### ', content)
+    if first is None:
+        raise ValueError('README.md needs a ### subsection under ## Nuts and bolts')
+    return content[first.start():].strip()
 
 
 def code_url(path):
@@ -384,7 +383,7 @@ def index_text(paths, readme):
         if n != 1:
             raise ValueError(f'Missing shared {section} markers in index.md')
 
-    # Regenerate the gallery inside markers introduced by the one-time patch.
+    # Regenerate the gallery between its markers.
     gallery = (GALLERY_START + '\n' + myst_gallery(gallery_items(paths))
                + '\n' + GALLERY_END)
     if (text.count(GALLERY_START) != 1 or text.count(GALLERY_END) != 1

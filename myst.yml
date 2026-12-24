@@ -12,6 +12,7 @@ project:
       children:
         - pattern: 0_nuclear_data/*.ipynb
     - title: Cross sections
+      file: 1_cross_sections/README.md
       children:
         - pattern: 1_cross_sections/*.ipynb
     - title: Materials
@@ -22,6 +23,7 @@ project:
       file: 3_geometry/README.md
       children:
         - pattern: 3_geometry/*.ipynb
+        - file: 3_geometry/open_geometry_models.md
     - title: Run on a single machine
       file: 4_run/README.md
       children:

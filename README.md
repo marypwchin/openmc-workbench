@@ -39,6 +39,7 @@ Rather than a polished end-user tutorial, the workbench is a record of explorati
   <a href="0_nuclear_data/README.md"><img src="0_nuclear_data/exploring_endf.svg" alt="exploring endf" width="280"></a>
   <a href="1_cross_sections/README.md"><img src="1_cross_sections/ways_to_plot.svg" alt="ways to plot" width="280"></a>
   <a href="2_materials/README.md"><img src="2_materials/material_definition_methods.svg" alt="material definition methods" width="280"></a>
+  <a href="3_geometry/open_geometry_models.md"><img src="3_geometry/open_geometry_models.svg" alt="open geometry models" width="280"></a>
   <a href="3_geometry/README.md"><img src="3_geometry/pacman_map_to_geometries.svg" alt="pacman map to geometries" width="280"></a>
   <a href="4_run/README.md"><img src="4_run/tritium_breeding_context.svg" alt="tritium breeding context" width="280"></a>
   <a href="5_MPI_OpenMP_Slurm/README.md"><img src="5_MPI_OpenMP_Slurm/openmc_computing_platforms.svg" alt="OpenMC computing platforms" width="280"></a>
