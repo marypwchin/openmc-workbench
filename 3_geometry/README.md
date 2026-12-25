@@ -10,4 +10,10 @@ The character map is adapted from [Pac-Man Parameterized](https://github.com/phi
 
 The geometry is easy to rescale. In the example, `TILE_CM = 100.0` sets the width of each tile, including the narrowest walls. Increasing it makes the walls *and corridors* wider together; `MAZE_Z_HALF_CM` and `SLAB_CM` independently control the maze's axial thickness and the end slabs. A change to a parameter or two adapts the maze to different transport conditions, including investigations at higher energies, without redrawing it.
 
-**→** [3_0_ways_to_build_pacman_maze.ipynb](3_0_ways_to_build_pacman_maze.ipynb) 
+**→** [3_0_ways_to_build_pacman_maze.ipynb](3_0_ways_to_build_pacman_maze.ipynb)
+
+## Borrow one instead
+
+[![Slices of six open-source OpenMC models: PWR assembly, CANDU bundle, hexagonal lattice, TRISO particles, shielded room and spherical blanket](open_geometry_models.svg)](open_geometry_models.md)
+
+**→** [open_geometry_models.md](open_geometry_models.md) is a picture catalog of open-source OpenMC geometries: tutorials, shielding problems, benchmarks and tokamaks.

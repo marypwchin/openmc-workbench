@@ -21,7 +21,7 @@ By Mary P. W. Chin
 
 <!-- shared:status -->
 
-v1.0.0 is a snapshot of the workbench as of December 2026, run with OpenMC 0.16.0.
+v1.1.0 is a snapshot of the workbench as of December 2026, run with OpenMC 0.16.0.
 
 The repository is public in the spirit of open-source collaboration and scientific exchange. Alongside the Jupyter notebooks and C++ programs, it documents what goes on behind the scenes — data preparation, configuration, and computational environment — for transparency and reproducibility.
 
@@ -99,31 +99,35 @@ the [ENDF/B-VIII.1 exploration notebook](0_nuclear_data/0_1_explore_endf_b81.ipy
 :gutter: 2
 
 :::{grid-item}
-[![exploring endf](0_nuclear_data/exploring_endf.svg)](0_nuclear_data/0_0_set_up_nuclear_data.ipynb)
+[![exploring endf](0_nuclear_data/exploring_endf.svg)](0_nuclear_data/README.md)
 :::
 
 :::{grid-item}
-[![ways to plot](1_cross_sections/ways_to_plot.svg)](1_cross_sections/1_0_ways_to_plot.ipynb)
+[![ways to plot](1_cross_sections/ways_to_plot.svg)](1_cross_sections/README.md)
 :::
 
 :::{grid-item}
-[![material definition methods](2_materials/material_definition_methods.svg)](2_materials/2_0_ways_to_define_materials.ipynb)
+[![material definition methods](2_materials/material_definition_methods.svg)](2_materials/README.md)
 :::
 
 :::{grid-item}
-[![pacman map to geometries](3_geometry/pacman_map_to_geometries.svg)](3_geometry/3_0_ways_to_build_pacman_maze.ipynb)
+[![open geometry models](3_geometry/open_geometry_models.svg)](3_geometry/open_geometry_models.md)
 :::
 
 :::{grid-item}
-[![tritium breeding context](4_run/tritium_breeding_context.svg)](4_run/4_0_breeder_tritium_neutron_maps.ipynb)
+[![pacman map to geometries](3_geometry/pacman_map_to_geometries.svg)](3_geometry/README.md)
 :::
 
 :::{grid-item}
-[![OpenMC computing platforms](5_MPI_OpenMP_Slurm/openmc_computing_platforms.svg)](5_MPI_OpenMP_Slurm/5_1_runtime_metrics_from_multisystems_runs.ipynb)
+[![tritium breeding context](4_run/tritium_breeding_context.svg)](4_run/README.md)
 :::
 
 :::{grid-item}
-[![OpenMC runtime extraction](5_MPI_OpenMP_Slurm/openmc_runtime_extraction.svg)](5_MPI_OpenMP_Slurm/5_1_runtime_metrics_from_multisystems_runs.ipynb)
+[![OpenMC computing platforms](5_MPI_OpenMP_Slurm/openmc_computing_platforms.svg)](5_MPI_OpenMP_Slurm/README.md)
+:::
+
+:::{grid-item}
+[![OpenMC runtime extraction](5_MPI_OpenMP_Slurm/openmc_runtime_extraction.svg)](5_MPI_OpenMP_Slurm/README.md)
 :::
 
 ::::

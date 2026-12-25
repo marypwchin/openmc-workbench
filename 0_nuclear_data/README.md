@@ -16,8 +16,8 @@ That adds up to roughly 126 GiB. Before downloading or converting anything, set 
 
 Two alternative formats are provided:
 
-- **`0_0_set_up_nuclear_data.ipynb`** — The primary, documented Jupyter notebook, allowing users to inspect and execute the setup step by step.
-- **`0_0_set_up_nuclear_data.py`** — A standalone Python script exported from the notebook for command-line execution.
+- **[`0_0_set_up_nuclear_data.ipynb`](0_0_set_up_nuclear_data.ipynb)** — The primary, documented Jupyter notebook, allowing users to inspect and execute the setup step by step.
+- **[`0_0_set_up_nuclear_data.py`](0_0_set_up_nuclear_data.py)** — A standalone Python script exported from the notebook for command-line execution.
 
 The two are alternatives, not sequential steps. Run either one; not both.
 
@@ -27,4 +27,14 @@ A shell (`.sh`) version is not provided because the setup relies substantially o
   <img src="exploring_endf.svg" width="1100">
 </p>
 
-**→** [0_1_explore_endf_b81.ipynb](0_1_explore_endf_b81.ipynb) 
+**→** [0_1_explore_endf_b81.ipynb](0_1_explore_endf_b81.ipynb)
+
+**→** [0_2_catalog_nuclear_data_libraries.ipynb](0_2_catalog_nuclear_data_libraries.ipynb)
+
+**→** [0_3_revisit_HDF5_extract_temperatures.ipynb](0_3_revisit_HDF5_extract_temperatures.ipynb)
+
+In C++:
+
+**→** [0_4_cross_sections_xml_pugixml.cpp](0_4_cross_sections_xml_pugixml.cpp)
+
+**→** [0_5_inspect_hdf5_reactions.cpp](0_5_inspect_hdf5_reactions.cpp)

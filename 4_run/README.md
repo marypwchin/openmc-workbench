@@ -8,3 +8,5 @@ A D–T fusion reaction releases a neutron of about 14.1 MeV. As neutrons pass t
 
 
 **→** [`4_0_breeder_tritium_neutron_maps.ipynb`](4_0_breeder_tritium_neutron_maps.ipynb)
+
+**→** [`4_1_ways_to_run_and_post_process.ipynb`](4_1_ways_to_run_and_post_process.ipynb)

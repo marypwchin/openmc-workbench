@@ -20,3 +20,6 @@ a.out
 # Generated Pac-Man geometry plots
 pacman_plots_csg/
 pacman_plots_lattice/
+
+# MyST build outputs
+_build
