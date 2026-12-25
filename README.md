@@ -25,7 +25,7 @@ The [Workbench website](https://marypwchin.github.io/openmc-workbench/) of this 
 
 <!-- shared:status -->
 
-v1.0.0 is a snapshot of the workbench as of December 2026, run with OpenMC 0.16.0.
+v1.1.0 is a snapshot of the workbench as of December 2026, run with OpenMC 0.16.0.
 
 The repository is public in the spirit of open-source collaboration and scientific exchange. Alongside the Jupyter notebooks and C++ programs, it documents what goes on behind the scenes — data preparation, configuration, and computational environment — for transparency and reproducibility.
 
